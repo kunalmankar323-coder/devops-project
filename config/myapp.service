@@ -1,0 +1,14 @@
+[Unit]
+Description=MyApp web service
+After=network.target
+
+[Service]
+User=appsvc
+Group=appsvc
+WorkingDirectory=/opt/myapp/app
+EnvironmentFile=/etc/myapp/myapp.env
+ExecStart=/opt/myapp/venv/bin/gunicorn --bind 127.0.0.1:${PORT} app:app
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
