@@ -4,4 +4,6 @@ Flask app deployed behind nginx on Ubuntu, with SSH hardening, a firewall, monit
 
 ## Features
 - Base deployment (systemd + nginx)
+- Base deployment (systemd + nginx)
 - Firewall documentation
+- Health monitoring script
